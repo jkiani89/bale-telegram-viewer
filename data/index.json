@@ -1,0 +1,122 @@
+{
+  "updated_at": 1797064794,
+  "channels": [
+    {
+      "id": "durov",
+      "title": "Pavel Durov",
+      "avatar": "media/durov/avatar.webp",
+      "description": "پست‌های رسمی پاول دورف (بنیان‌گذار تلگرام)",
+      "last_post": {
+        "id": 584,
+        "date": "2026-12-09T19:30:05+00:00",
+        "timestamp": 1796844605,
+        "snippet": "AI lets you build an app in minutes. But Apple can still take months to approve it. That r..."
+      },
+      "total_posts": 20
+    },
+    {
+      "id": "varzesh3",
+      "title": "ورزش سه",
+      "avatar": "media/varzesh3/avatar.webp",
+      "description": "اخبار ورزشی ایران و جهان",
+      "last_post": {
+        "id": 309121,
+        "date": "2026-12-12T08:28:58+00:00",
+        "timestamp": 1797064138,
+        "snippet": "📺 برنامه مسابقات مهم امروز ⚡️ صفحه نتایج زنده: varzesh3.ir/livescore 🆔 @varzesh3"
+      },
+      "total_posts": 40
+    },
+    {
+      "id": "isna94",
+      "title": "خبرگزاری ایسنا",
+      "avatar": "media/isna94/avatar.webp",
+      "description": "کانال رسمی خبرگزاری دانشجویان ایران (ایسنا)",
+      "last_post": {
+        "id": 417968,
+        "date": "2026-12-12T08:37:01+00:00",
+        "timestamp": 1797064621,
+        "snippet": "باند شمالی تونل شهدای غزه از ساعت ۲۴ امشب مسدود می‌شود  شرکت کنترل ترافیک تهران: 🔹با توجه ..."
+      },
+      "total_posts": 40
+    },
+    {
+      "id": "zoomit",
+      "title": "زومیت",
+      "avatar": "media/zoomit/avatar.webp",
+      "description": "اخبار فناوری، موبایل، بررسی گجت‌ها و هوش مصنوعی",
+      "last_post": {
+        "id": 9,
+        "date": "2025-12-27T17:51:12+00:00",
+        "timestamp": 1766857872,
+        "snippet": "🔥Did you like any usernames?   📲Follow the link below and pick one you like!  https://t.me..."
+      },
+      "total_posts": 2
+    },
+    {
+      "id": "digiato",
+      "title": "دیجیاتو",
+      "avatar": "media/digiato/avatar.webp",
+      "description": "زندگی با تکنولوژی، اخبار فناوری و بررسی خودرو",
+      "last_post": {
+        "id": 116707,
+        "date": "2026-12-12T08:28:16+00:00",
+        "timestamp": 1797064096,
+        "snippet": "🔵ادوارد اسنودن: سم آلتمن باید به زندان بیفتد تا برای صنعت فناوری درس عبرت شود ⏺«ادوارد اسن..."
+      },
+      "total_posts": 40
+    },
+    {
+      "id": "farsna",
+      "title": "خبرگزاری فارس",
+      "avatar": "media/farsna/avatar.webp",
+      "description": "اخبار سیاسی، اقتصادی، اجتماعی و بین‌المللی",
+      "last_post": {
+        "id": 479532,
+        "date": "2026-12-12T08:13:29+00:00",
+        "timestamp": 1797063209,
+        "snippet": "هشدار ونس درباره وقوع انقلاب در آمریکا  🔹معاون رئیس‌جمهور آمریکا جی‌دی ونس، هشدار داد که ا..."
+      },
+      "total_posts": 40
+    },
+    {
+      "id": "akharinkhabar",
+      "title": "آخرین خبر",
+      "avatar": "media/akharinkhabar/avatar.webp",
+      "description": "سریع‌ترین و داغ‌ترین اخبار روز ایران و جهان",
+      "last_post": {
+        "id": 650191,
+        "date": "2026-12-12T08:36:48+00:00",
+        "timestamp": 1797064608,
+        "snippet": "🎥 کلیپ جالب باشگاه شمس آذر برای بازی امروز مقابل استقلال  @Akharinkhabar | akharinkhabar.i..."
+      },
+      "total_posts": 40
+    },
+    {
+      "id": "khabar_fouri",
+      "title": "خبر فوری",
+      "avatar": "media/khabar_fouri/avatar.webp",
+      "description": "اخبار فوری و لحظه‌ای ایران و جهان",
+      "last_post": {
+        "id": 560502,
+        "date": "2026-12-12T08:19:08+00:00",
+        "timestamp": 1797063548,
+        "snippet": "وزیر آموزش و پرورش: تعطیلی مدارس حداکثر دو هفته ادامه خواهد داشت وزیر آموزش و پرورش با اشا..."
+      },
+      "total_posts": 40
+    },
+    {
+      "id": "naghal_bashi",
+      "title": "نقال‌باشی",
+      "avatar": "media/naghal_bashi/avatar.webp",
+      "description": "پادکست‌ها، فایل‌های صوتی و روایت‌های نقال‌باشی",
+      "last_post": {
+        "id": 462,
+        "date": "2026-12-12T07:17:16+00:00",
+        "timestamp": 1797059836,
+        "snippet": "با انتخاب گادی ایزنکوت به‌عنوان نخست‌وزیر جدید اسرائیل، یکی از مهم‌ترین پرسش‌های پیش روی ت..."
+      },
+      "total_posts": 20
+    }
+  ]
+}
