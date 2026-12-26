@@ -1,0 +1,122 @@
+{
+  "updated_at": 1798292473,
+  "channels": [
+    {
+      "id": "durov",
+      "title": "Pavel Durov",
+      "avatar": "media/durov/avatar.webp",
+      "description": "پست‌های رسمی پاول دورف (بنیان‌گذار تلگرام)",
+      "last_post": {
+        "id": 584,
+        "date": "2026-12-09T19:30:05+00:00",
+        "timestamp": 1796844605,
+        "snippet": "AI lets you build an app in minutes. But Apple can still take months to approve it. That r..."
+      },
+      "total_posts": 20
+    },
+    {
+      "id": "varzesh3",
+      "title": "ورزش سه",
+      "avatar": "media/varzesh3/avatar.webp",
+      "description": "اخبار ورزشی ایران و جهان",
+      "last_post": {
+        "id": 310197,
+        "date": "2026-12-26T13:21:04+00:00",
+        "timestamp": 1798291264,
+        "snippet": "یکی از بین این همه نام جذاب؛ 🔴 ‌ستاره‌ای بزرگ در مسیر رختکن پرسپولیس!  ⚠️ در میان نام‌های ..."
+      },
+      "total_posts": 40
+    },
+    {
+      "id": "isna94",
+      "title": "خبرگزاری ایسنا",
+      "avatar": "media/isna94/avatar.webp",
+      "description": "کانال رسمی خبرگزاری دانشجویان ایران (ایسنا)",
+      "last_post": {
+        "id": 420223,
+        "date": "2026-12-26T13:38:12+00:00",
+        "timestamp": 1798292292,
+        "snippet": "علت اصلی افزایش قیمت پیاز و گوجه‌فرنگی اعلام شد  مدیرکل دفتر بازرگانی داخلی و کالاهای کشاو..."
+      },
+      "total_posts": 40
+    },
+    {
+      "id": "zoomit",
+      "title": "زومیت",
+      "avatar": "media/zoomit/avatar.webp",
+      "description": "اخبار فناوری، موبایل، بررسی گجت‌ها و هوش مصنوعی",
+      "last_post": {
+        "id": 9,
+        "date": "2025-12-27T17:51:12+00:00",
+        "timestamp": 1766857872,
+        "snippet": "🔥Did you like any usernames?   📲Follow the link below and pick one you like!  https://t.me..."
+      },
+      "total_posts": 2
+    },
+    {
+      "id": "digiato",
+      "title": "دیجیاتو",
+      "avatar": "media/digiato/avatar.webp",
+      "description": "زندگی با تکنولوژی، اخبار فناوری و بررسی خودرو",
+      "last_post": {
+        "id": 117257,
+        "date": "2026-12-26T13:17:12+00:00",
+        "timestamp": 1798291032,
+        "snippet": "🔴سرقت ۸۴ میلیون دلار رمزارز از صرافی کوین‌بیس در روز کریسمس تأیید شد ⏺کوین‌بیس حمله سایبری..."
+      },
+      "total_posts": 40
+    },
+    {
+      "id": "farsna",
+      "title": "خبرگزاری فارس",
+      "avatar": "media/farsna/avatar.webp",
+      "description": "اخبار سیاسی، اقتصادی، اجتماعی و بین‌المللی",
+      "last_post": {
+        "id": 482207,
+        "date": "2026-12-26T13:25:33+00:00",
+        "timestamp": 1798291533,
+        "snippet": "مدارس ۱۰ شهرستان آذربایجان‌شرقی فردا مجازی شد 🔹آموزش‌وپرورش آذربایجان‌شرقی: مدارس در شهرست..."
+      },
+      "total_posts": 40
+    },
+    {
+      "id": "akharinkhabar",
+      "title": "آخرین خبر",
+      "avatar": "media/akharinkhabar/avatar.webp",
+      "description": "سریع‌ترین و داغ‌ترین اخبار روز ایران و جهان",
+      "last_post": {
+        "id": 653317,
+        "date": "2026-12-26T13:40:31+00:00",
+        "timestamp": 1798292431,
+        "snippet": "🔺🔻گفت‌وگوی تلفنی وزرای خارجه ایران و عراق 🔹عراقچی در این گفت‌وگو ضمن ابراز نگرانی دولت جمه..."
+      },
+      "total_posts": 40
+    },
+    {
+      "id": "khabar_fouri",
+      "title": "خبر فوری",
+      "avatar": "media/khabar_fouri/avatar.webp",
+      "description": "اخبار فوری و لحظه‌ای ایران و جهان",
+      "last_post": {
+        "id": 562463,
+        "date": "2026-12-26T13:39:18+00:00",
+        "timestamp": 1798292358,
+        "snippet": "گفت‌وگوی تلفنی وزرای خارجه ایران و عراق 🔹سیدعباس عراقچی وزیر امور خارجه جمهوری اسلامی ایرا..."
+      },
+      "total_posts": 40
+    },
+    {
+      "id": "naghal_bashi",
+      "title": "نقال‌باشی",
+      "avatar": "media/naghal_bashi/avatar.webp",
+      "description": "پادکست‌ها، فایل‌های صوتی و روایت‌های نقال‌باشی",
+      "last_post": {
+        "id": 471,
+        "date": "2026-12-24T16:57:15+00:00",
+        "timestamp": 1798131435,
+        "snippet": "ابن‌عربی و سلطان  هشتصد سال پیش، در روزگاری که صلیبیون از غرب و مغول‌ها از شرق به سرزمین‌ه..."
+      },
+      "total_posts": 20
+    }
+  ]
+}
