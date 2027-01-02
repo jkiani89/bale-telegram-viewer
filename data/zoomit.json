@@ -1,0 +1,48 @@
+{
+  "channel": {
+    "id": "zoomit",
+    "title": "Usernames • @og_names",
+    "description": "",
+    "avatar_remote_url": "https://cdn4.telesco.pe/file/PpNNvWqYT4LW0MuUKoxfce9ESi-PpmNRqdEOTmSSE5Z-Mix76SFHUKSPS4Y7x0sUkNTMtGCZevWpps7YHHXFU1NzOhfIrjwjaAcsCs0GFvj910FWz56YnALIBIMJdJYB3SYl1q_WsNkLrsUIq7QWyY6KLcgG1QdUgUchMVVqC28FqmTvcVAnQPGcwWaipkBRgIVIzaxzt5yUc18FdtwloSyiwbU5gzfxyQcmUXusjJ_UxKWA5FrtOsNV-6dIP645ByEUeBhdNLxLbaYmsG4REI1t-uA7NWVSr2DDK0CuoMQ38LtzklKLfEpmqt8HmtTqrFfBhLpNDN7WCd7cOxt__w.jpg",
+    "avatar": "media/zoomit/avatar.webp",
+    "subscribers": "44",
+    "verified": false,
+    "last_updated": 1798916163
+  },
+  "messages": [
+    {
+      "id": 1,
+      "date": "2025-12-24T19:28:19+00:00",
+      "timestamp": 1766604499,
+      "text_html": "Channel created",
+      "views": null,
+      "media_type": "none",
+      "media": {
+        "photos": [],
+        "video": null,
+        "audio": null,
+        "document": null
+      },
+      "forward_from": null,
+      "reply_to": null,
+      "original_url": "https://t.me/zoomit/1"
+    },
+    {
+      "id": 9,
+      "date": "2025-12-27T17:51:12+00:00",
+      "timestamp": 1766857872,
+      "text_html": "<i><b>🔥</b></i>Did you like any usernames? <br><br><i><b>📲</b></i>Follow the link below and pick one you like!<br><br><a href=\"https://t.me/nftuserssell\" target=\"_blank\" rel=\"noopener noreferrer\"><b>https://t.me/nftuserssell</b></a>",
+      "views": "2.4K",
+      "media_type": "none",
+      "media": {
+        "photos": [],
+        "video": null,
+        "audio": null,
+        "document": null
+      },
+      "forward_from": null,
+      "reply_to": null,
+      "original_url": "https://t.me/zoomit/9"
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "channel": {
+    "id": "durov",
+    "title": "Pavel Durov",
+    "description": "Founder/CEO/Owner of Telegram.Founder of TON/Gram.Half-part troll.",
+    "avatar_remote_url": "https://cdn4.telesco.pe/file/tDBePA0ZbYndb4PhoQBP9ngIpl8NTvB_ZbAMIGeQ9dB3inBnSgZimzKJWiVmyGG2oelvHf4RPThkVeUVYPqtrjjLTsAGKiztY2QEgE6FMn4NjjMLWLupUbO3_tw0FPkRN29CwT5Gw85Fa4sfCt7MTkRmQbomT6l4eqa5OQMUtHd68howMxLdXFFUKOXB-zZ0zMnSC9k3dN37llJOAW8d3myUXerv2S0mDa_CMvvbOUKxRppNeTbPbJNC0x_FLE3dcNySEe6PggK7m5YQ-AggiWwSHtCI8jd-DOfYJN2OOvJcJlQf4yeK1b_Pa3PjpzaqdNr2sb5ROYYILVhGegonaA.jpg",
+    "avatar": "media/durov/avatar.webp",
+    "subscribers": "9.57M",
+    "verified": true,
+    "last_updated": 1798916146
+  },
+  "messages": [
+    {
+      "id": 566,
+      "date": "2026-11-19T22:12:20+00:00",
+      "timestamp": 1795126340,
+      "text_html": "Apple finally made a phone that’s both too big and too small.<br><br>It folds in half. Just like your enthusiasm.<br><br>We still made Telegram look incredible at both wrong sizes.<br><br>We do a lot of charity work.",
+      "views": "3.13M",
+      "media_type": "video",
+      "media": {
+        "photos": [],
+        "video": {
+          "duration": null,
+          "remote_video_url": "https://cdn4.telesco.pe/file/d9d6cc9bd0.mp4?token=HCkoQJOkO_RqyAHT77sGodu_vpoV3mN9ehljpl6dOnjlA_3wBzLkuxbG_77BBOf_L6afI8xyEzHoM-3N3flUE4okzg9j0QhICj8qrEvfEYHqjU_XBN_wRy_icRXr-fHvxO6IOrq7Ig3QrZF4mjUnDQYpN4d5DOiWJEWrIQNc1vvCIMZ4dXQx9NBGq_Qeoc_GdAgUxenjHfvp5XplPQOJR8SYdr_IYrBkaP_HlFtw1tVUWYJCOkq4kHTmDC0s3ritIs35TPGhKyZG1PuHY4T7UmTmUeym32eJpQfvtfERaBrWrMCVmlM0QG01ps4dTNA5Siibd06UgmeMjSrilQA6hQ",
+          "local_video_path": "media/durov/566.mp4",
+          "remote_thumb_url": "https://cdn4.telesco.pe/file/Nmts4qRAxQlrGI65CadUIp8xEggccZBOon3BB3SGf3rkbH3yTUBQzht6ra4lnRptoh6YrlwxUGO06fwrRwG2F2QOYkVvBUX4HsdVoJ0FMPNjq-HMv_9tWYBNkwWa39oJXQ3eg3kx9h8_lgiWHHGiTmpm6HwT-P8vInyWi8E7SCdcwyFCEW29WmZuk3lA-wvyzpN-gXVLntdBT87udwZryKoLx0zxwS6_yGsitrWGxJK6ZaFOwsxhSJk2lfpioyAQSf5h6QaBj5bABBykHJvB1RUbKC_YMV_BGeyjtd7X_htJ_xE_aXmyedGJ5_HIOGcRwc356jAf2POsC9dlgXDxfQ",
+          "local_thumb_path": "media/durov/566_thumb.webp",
+          "thumb_url": "media/durov/566_thumb.webp",
+          "original_url": "https://t.me/durov/566",
+          "local_video_url": "media/durov/566.mp4"
+        },
+        "audio": null,
+        "document": null
+      },
+      "forward_from": null,
+      "reply_to": null,
+      "original_url": "https://t.me/durov/566"
+    },
+    {
+      "id": 567,
+      "date": "2026-11-20T20:47:30+00:00",
+      "timestamp": 1795207650,
+      "text_html": "I was offered $256,000 for the <a href=\"https://t.me/pride\" target=\"_blank\" rel=\"noopener noreferrer\">@pride</a> username on Telegram.<br><br>I don’t need the username.<br><br>But if I sell, does that mean I sold my pride? <i><b>🤔</b></i>",
+      "views": "2.85M",
+      "media_type": "none",
+      "media": {
+        "photos": [],
+        "video": null,
+        "audio": null,
+        "document": null
+      },
+      "forward_from": null,
+      "reply_to": null,
+      "original_url": "https://t.me/durov/567"
+    },
+    {
+      "id": 568,
+      "date": "2026-11-21T22:48:52+00:00",
+      "timestamp": 1795301332,
+      "text_html": "You won't look professional in 2027 if your QR is unpimped.",
+      "views": "3.05M",
+      "media_type": "video",
+      "media": {
+        "photos": [],
+        "video": {
+          "duration": "0:24",
+          "remote_video_url": "https://cdn4.telesco.pe/file/e865fee2c6.mp4?token=sl6yOGdS7gZUsJ132oDocPXIccU081ihy0u3OK1BffQkfzJ-fJgMCrBgQ27UjI9sCE2HjoJcBodAuMaSlegmrV5fX-SwrnU_1Y17pxVyISa3qFr5J9-TFtDRTElHCmA0E5yN97O8zUT6wIDLQmHKOCgGR5qdiD-TZiJBZHxIJ9mEOVRwplKABXhjXt8iZHboh57YACTch-2guZBjqSEMkF246fU_RSH2nCcSjN8vv8tP6AIVOMR2-K_U2UIjW91YMJpRO-2JGuNradrq2KZ1XKVGcZaY-XjGR26PrIW0iwcTDR6aGZq_mhB7MVGM6S1mW6LTUSPKbcuHpia-LqbI-0npyKqlO35yWBOkg5G3j91-fksDoAtrPbacKBBVt3yA8KUgnLw6rbjbrAPjkW5hJOUSvJJ7tLditbkw5VfNkD1MubbpnocXONYw_5GR4S1XS3qmk5pQqSWs1WnebgKEeIvXDE0QR-4TBiPoRmqz6bJ8AKyioXADFz6LKkwEJTn5RfhNrljImnwc9V0hEg0Qioy7HT5C_eGa1Rpqc-TrimiNeM81rDEz2g-lkk8-Y_s3ejjQKV42SJ8OxyfU1SI_csspMFowizXwyW9mRhi5_XUZ0IN3_Ura_91bsuzX-h1s4SotTa8yrxJgK28N2_oW1IcBsZ4CKJ70bIu1ZwS4_kg",
+          "local_video_path": "media/durov/568.mp4",
+          "remote_thumb_url": "https://cdn4.telesco.pe/file/oIry0kYTHKfS8tuuOtM-lTGQqHDqr_VU9rJAwL-LKokxc4fQyWzTVfoeF36TFi4Iv9BogO0UvEIKVUBc3KYGMxxaZBLJCrCXdEI0BauAChxyW6bvQiCJMl3hP4xpa7ffrV0Ft5iBIIEmAGNR6oUQwYjZrTjq8WlPGxc3dcdRTDt67HF_1tzMlL6cH6RKBGETxwk_Ki2w7IqW61b6Xu2jXKOrmcmzLEWNiJWqLUAR05AhMvevFjvbe3IO1JB2qyW3_pM8VvybDNWMQpxWDHkq6MNW3WHqcB-4x68dtKeLAaatnQHqNWEJVZBPF_edJHW35I0YJFg0oa4Idbg9U9amzg",
+          "local_thumb_path": "media/durov/568_thumb.webp",
+          "thumb_url": "media/durov/568_thumb.webp",
+          "original_url": "https://t.me/durov/568",
+          "local_video_url": "media/durov/568.mp4"
+        },
+        "audio": null,
+        "document": null
+      },
+      "forward_from": null,
+      "reply_to": null,
+      "original_url": "https://t.me/durov/568"
+    },
+    {
+      "id": 569,
+      "date": "2026-11-22T22:17:13+00:00",
+      "timestamp": 1795385833,
+      "text_html": "The least realistic thing about GTA VI is that Jason and Lucia run a whole criminal operation without a single Telegram group.",
+      "views": "3.42M",
+      "media_type": "none",
+      "media": {
+        "photos": [],
+        "video": null,
+        "audio": null,
+        "document": null
+      },
+      "forward_from": null,
+      "reply_to": null,
+      "original_url": "https://t.me/durov/569"
+    },
+    {
+      "id": 570,
+      "date": "2026-11-23T21:00:12+00:00",
+      "timestamp": 1795467612,
+      "text_html": "<i><b>🎉</b></i> Jensen's back. <br><br>Nvidia's board finally understood that a CEO has to evaluate Chinese models personally. <br><br>You can't delegate that.",
+      "views": "2.84M",
+      "media_type": "none",
+      "media": {
+        "photos": [],
+        "video": null,
+        "audio": null,
+        "document": null
+      },
+      "forward_from": null,
+      "reply_to": null,
+      "original_url": "https://t.me/durov/570"
+    },
+    {
+      "id": 572,
+      "date": "2026-11-24T21:48:27+00:00",
+      "timestamp": 1795556907,
+      "text_html": "Someone offered me $1M for the <a href=\"https://t.me/liar\" target=\"_blank\" rel=\"noopener noreferrer\">@liar</a> username on Telegram.<br><br>I want to believe the money is real.<br><br>But it's hard to trust a man who wants to be known as <a href=\"https://t.me/liar\" target=\"_blank\" rel=\"noopener noreferrer\">@liar</a> <i><b>🤔</b></i>",
+      "views": "2.56M",
+      "media_type": "none",
+      "media": {
+        "photos": [],
+        "video": null,
+        "audio": null,
+        "document": null
+      },
+      "forward_from": null,
+      "reply_to": null,
+      "original_url": "https://t.me/durov/572"
+    },
+    {
+      "id": 573,
+      "date": "2026-11-25T12:56:51+00:00",
+      "timestamp": 1795611411,
+      "text_html": "Someone offered me $1M for the @liar username on Telegram.  I want to believe the money is real.  But it's hard to trust a man who wants to be known as @liar <i><b>🤔</b></i>",
+      "views": "2.47M",
+      "media_type": "none",
+      "media": {
+        "photos": [],
+        "video": null,
+        "audio": null,
+        "document": null
+      },
+      "forward_from": null,
+      "reply_to": {
+        "id": 572,
+        "text_snippet": "Someone offered me $1M for the @liar username on Telegram.  I want to believe the money is real.  Bu"
+      },
+      "original_url": "https://t.me/durov/573"
+    },
+    {
+      "id": 574,
+      "date": "2026-11-26T15:26:13+00:00",
+      "timestamp": 1795706773,
+      "text_html": "Telegram gifts are the only NFTs still alive.<br><br><i><b>📈</b></i> They are up <b>2.5x</b> since issuance <b>1–2</b> years ago, despite crypto winter.<br><br>This week, P2P gift trading on Telegram moved on-chain:<br><br>— Sales &amp; offers run on smart contracts.<br><br>— Grams go instantly to sellers' wallets.<br><br>— Fees cut from <b>10%</b> to <b>2%</b> <i><b>🎉</b></i>",
+      "views": "2.41M",
+      "media_type": "none",
+      "media": {
+        "photos": [],
+        "video": null,
+        "audio": null,
+        "document": null
+      },
+      "forward_from": null,
+      "reply_to": null,
+      "original_url": "https://t.me/durov/574"
+    },
+    {
+      "id": 575,
+      "date": "2026-11-27T23:00:04+00:00",
+      "timestamp": 1795820404,
+      "text_html": "<i><b>🚨</b></i> iPhone users are being hacked on a massive scale.<br><br>If your iOS is even slightly outdated, all your data is at risk.<br><br>Just opening a website can be enough to get you hacked.<br><br>We're sending this warning to all our users on older iOS versions:",
+      "views": "2.98M",
+      "media_type": "photo",
+      "media": {
+        "photos": [
+          {
+            "url": "media/durov/575_0.webp",
+            "remote_url": "https://cdn4.telesco.pe/file/u7seN-5y2YSdLmwhirNJxuwNXNJlIFbv5VOMXvZes9ZxqbmW_0wYda7BzlwZGyBOxlUT1MJMfuUZghtX4Ac36WZ1-tAnQtMyryP-Zb6zRqjq_BlCBVCrQjR6wMzM6pXAD7jS3YnoJC6JRaP7XNBrohS1kfQU0FJqlgRg0GsOGzChxgUfEpT8fMu6wgrngtNxIh4SZlzsdTlgQ6j0RYYc02StxmHIbLoEjlVJjurTLrvkM8GfF2zjTrAS2BxaKYeMEdCbsPjVQXZxmUIixnCLGm9mNd0ZBjoxSNTu9yUPP6svZBZHpT13bO2Oio5rQJyfGvGsxAEk727umBmwgJCDQg.jpg"
+          }
+        ],
+        "video": null,
+        "audio": null,
+        "document": null
+      },
+      "forward_from": null,
+      "reply_to": null,
+      "original_url": "https://t.me/durov/575"
+    },
+    {
+      "id": 577,
+      "date": "2026-11-28T17:02:19+00:00",
+      "timestamp": 1795885339,
+      "text_html": "<a href=\"https://t.me/TotalGlitchBot?startapp\" target=\"_blank\" rel=\"noopener noreferrer\">This game</a> is more realistic than GTA VI <i><b>🤝</b></i><br><br><a href=\"https://t.me/totalglitch_en/121\" target=\"_blank\" rel=\"noopener noreferrer\">https://t.me/totalglitch_en/121</a>",
+      "views": "2.48M",
+      "media_type": "video",
+      "media": {
+        "photos": [],
+        "video": {
+          "duration": "0:26",
+          "remote_video_url": "https://cdn4.telesco.pe/file/047d56ee61.mp4?token=ZXItUhuZVbtON_jTZX5Zd24japZc_2ZU4pDI2l6eS2_tvjw8QAslH4ZSZHqE0bZcQxVn5mK0xjERl-CmGlhwUzkKOY_qGgCsmr98ORNpKLDoBGO2e3JNzdgZz3spgWhibVWSmKBKk258RmrRREK9B-KZ9vJ5-s1DhakHuUPHhZj5ijKpAEKmhU13doUo297f8U2Dehc0YNcEISfaWA_C3GV_OR9a9AOKwJHSF6jOjf7VktHa8NwYoh3zhVq-CEIp38EKMa2g85q_8N5AZ7zu2upqipv5aSKFbLHv8h6YayE_2f-ET_0Vbs2xozaHgSDQ8a3XCC5TPjsq3AqfNnpfwQ",
+          "local_video_path": "media/durov/577.mp4",
+          "remote_thumb_url": null,
+          "local_thumb_path": null,
+          "thumb_url": null,
+          "original_url": "https://t.me/durov/577",
+          "local_video_url": "media/durov/577.mp4"
+        },
+        "audio": null,
+        "document": null
+      },
+      "forward_from": null,
+      "reply_to": null,
+      "original_url": "https://t.me/durov/577"
+    },
+    {
+      "id": 578,
+      "date": "2026-11-29T11:36:19+00:00",
+      "timestamp": 1795952179,
+      "text_html": "<i><b>🇪🇸</b></i> In February, we <a href=\"https://t.me/durov/469\" target=\"_blank\" rel=\"noopener noreferrer\">warned</a> users in Spain about Sánchez’s attacks on digital freedom.<br><br>Now his regulator is “investigating” Telegram — claiming our warning may have violated GDPR.<br><br>If the goal was silence, expect disappointment.<br><br>GDPR protects privacy. Not politicians from criticism.",
+      "views": "2.54M",
+      "media_type": "none",
+      "media": {
+        "photos": [],
+        "video": null,
+        "audio": null,
+        "document": null
+      },
+      "forward_from": null,
+      "reply_to": null,
+      "original_url": "https://t.me/durov/578"
+    },
+    {
+      "id": 579,
+      "date": "2026-11-30T21:53:05+00:00",
+      "timestamp": 1796075585,
+      "text_html": "Everyone I know in Spain is celebrating. Sánchez lost.<br><br>He tried to <a href=\"https://t.me/durov/578\" target=\"_blank\" rel=\"noopener noreferrer\">weaponize</a> investigations.<br>Now he may get one of his own.<br><br>Macron and his clique are next in 2027.<br><br>This is the kind of European integration I support <i><b>🫶</b></i>",
+      "views": "2.57M",
+      "media_type": "none",
+      "media": {
+        "photos": [],
+        "video": null,
+        "audio": null,
+        "document": null
+      },
+      "forward_from": null,
+      "reply_to": null,
+      "original_url": "https://t.me/durov/579"
+    },
+    {
+      "id": 580,
+      "date": "2026-12-01T19:16:53+00:00",
+      "timestamp": 1796152613,
+      "text_html": "Speed gains across Telegram apps in the last <b>7 weeks</b>:<br><br><i><b>💬</b></i> Chat updates — <b>5×</b> faster<br><i><b>🚀</b></i> Video downloads — <b>4×</b> faster<br><i><b>👥</b></i> Opening groups — <b>8×</b> faster<br><i><b>📞</b></i> Call connection — <b>3×</b> faster<br><i><b>⚡️</b></i> File uploads — <b>3× </b>faster<br><br>The fastest messaging app got faster.<br>Our loading spinner is job-hunting <i><b>🥲</b></i>",
+      "views": "2.6M",
+      "media_type": "none",
+      "media": {
+        "photos": [],
+        "video": null,
+        "audio": null,
+        "document": null
+      },
+      "forward_from": null,
+      "reply_to": null,
+      "original_url": "https://t.me/durov/580"
+    },
+    {
+      "id": 581,
+      "date": "2026-12-07T13:34:44+00:00",
+      "timestamp": 1796650484,
+      "text_html": "The \"<a href=\"https://t.me/telelakel/1321\" target=\"_blank\" rel=\"noopener noreferrer\">RCE</a>\" was an FFmpeg bug, fixed this summer in 8.1.2.<br><br>Telegram iOS/Android moved to it months ago, so updated apps are safe.<br><br>Most apps that play audio or video use FFmpeg (Instagram, TikTok, WA etc) — so the issue wasn't Telegram-specific.<br><br>Keep calm — and keep your apps updated <i><b>😌</b></i>",
+      "views": "2.11M",
+      "media_type": "none",
+      "media": {
+        "photos": [],
+        "video": null,
+        "audio": null,
+        "document": null
+      },
+      "forward_from": null,
+      "reply_to": null,
+      "original_url": "https://t.me/durov/581"
+    },
+    {
+      "id": 582,
+      "date": "2026-12-07T16:49:16+00:00",
+      "timestamp": 1796662156,
+      "text_html": "<i><b>🎅🏼</b></i> Believing in the “independent press\" is like believing in Santa: someone else is paying, and the magic lasts only until you ask <a href=\"https://t.me/police_frequency/189922\" target=\"_blank\" rel=\"noopener noreferrer\">who pays</a>.<br><br>Santa’s still better than the \"independent press\":<br><br><i><b>🤡</b></i> Only fools you once a year<br><i><b>🆓</b></i> Doesn’t charge for his bullshit<br><i><b>🎁</b></i> Delivers",
+      "views": "2.5M",
+      "media_type": "none",
+      "media": {
+        "photos": [],
+        "video": null,
+        "audio": null,
+        "document": null
+      },
+      "forward_from": null,
+      "reply_to": null,
+      "original_url": "https://t.me/durov/582"
+    },
+    {
+      "id": 583,
+      "date": "2026-12-08T15:54:31+00:00",
+      "timestamp": 1796745271,
+      "text_html": "Locked out of your Telegram account?<br><br>We’ve set up a recovery page to help you get back in:<br><br><a href=\"https://telegram.org/restore\" target=\"_blank\" rel=\"noopener noreferrer\">https://telegram.org/restore</a><br><br>My DMs can finally retire from account recovery. <i><b>😌</b></i>",
+      "views": "2.83M",
+      "media_type": "none",
+      "media": {
+        "photos": [],
+        "video": null,
+        "audio": null,
+        "document": null
+      },
+      "forward_from": null,
+      "reply_to": null,
+      "original_url": "https://t.me/durov/583"
+    },
+    {
+      "id": 584,
+      "date": "2026-12-09T19:30:05+00:00",
+      "timestamp": 1796844605,
+      "text_html": "AI lets you build an app in minutes.<br>But Apple can still take months to approve it.<br>That review process won't survive the AI age.<br><br>On Telegram, you can launch and update Mini Apps instantly.<br>Users don't need to sign up. Monetization and viral mechanics are already built in.",
+      "views": "2.93M",
+      "media_type": "photo",
+      "media": {
+        "photos": [
+          {
+            "url": "media/durov/584_0.webp",
+            "remote_url": "https://cdn4.telesco.pe/file/NOKZiMOsm0l_bkwlkz37tI4EtcJAoyaEMUG7G1ueUIJ2lsdzzJBiT4N6D6hypOfrW6pA5H_-8Da_JxLXdDnB1nCfJ7n_UDF2ePRvEttDwaRolWVvNJpqEU2GEHA3mXrYV5Rm2ee-buC4eoQS41MfHRuA5x72kHjcGNY_0Bm6egTwBQtUDKQLEsQfF5f-k3O93mtWhuYF0OKxfs8e6d_ems-7R8Fz1Z0rmySWUKdjqEClzxuLTFKtkzYh9-KQBYIaUlTb0Yz7kdfHaoZBFLaHnWlhNWGWHYD4-T9UddqnBj3WMMmFktdX3ynN34ZbrLHMOZrUZwDPZkE-bjys4FdG6A.jpg"
+          }
+        ],
+        "video": null,
+        "audio": null,
+        "document": null
+      },
+      "forward_from": null,
+      "reply_to": null,
+      "original_url": "https://t.me/durov/584"
+    },
+    {
+      "id": 585,
+      "date": "2026-12-29T14:21:09+00:00",
+      "timestamp": 1798554069,
+      "text_html": "Telegram’s <a href=\"https://github.com/dkaraush/tinyasr\" target=\"_blank\" rel=\"noopener noreferrer\">TinyASR</a> is now the <b>#1 model</b> on <a href=\"https://huggingface.co/TelegramMessenger/TinyASR\" target=\"_blank\" rel=\"noopener noreferrer\">Hugging Face</a> across all categories.<br><br>It’s the best on-device speech-to-text model in <b>75</b> languages.<br><br>We trained it for our apps, but anyone can use it for free in their own projects <i><b>🤝</b></i>",
+      "views": "1.46M",
+      "media_type": "photo",
+      "media": {
+        "photos": [
+          {
+            "url": "media/durov/585_0.webp",
+            "remote_url": "https://cdn4.telesco.pe/file/Is7qliGS9hmo3SIOtvT1Aj245AdMqq_EnDXgLoDp96UpmHdbVg7Rk0363z2Dh2_5-0P7ZU4ekFa0yzXu7gQKtQVd_Dwj4yfywccurWYE6KFlBK_nx2LAIuFeXnbqvFhCdNpB26SuA8ROdi-a71me7KqAHjwG8mT6fe9TC2cqD9NZgRDOTYHYE9QEh_5faTXuUWS9Z4XPjGUbIf_LWANEV24fxDKDDZQh4HYp4eTD4o9UGgX7usdGr9GmsdFGPOhYsUvLjY47NGwwa7kZovEUXAwG9o8CHPhTfwmuOpnBXIxChfoEfyciJDGXE7xmxT8kNrs7kAea6PbgnUbcvuYoQw.jpg"
+          }
+        ],
+        "video": null,
+        "audio": null,
+        "document": null
+      },
+      "forward_from": null,
+      "reply_to": null,
+      "original_url": "https://t.me/durov/585"
+    },
+    {
+      "id": 586,
+      "date": "2026-12-31T16:21:57+00:00",
+      "timestamp": 1798734117,
+      "text_html": "Train your mind, spirit and body every day.<br><br>Stay smart, happy and strong! <i><b>✨</b></i>",
+      "views": "977K",
+      "media_type": "none",
+      "media": {
+        "photos": [],
+        "video": null,
+        "audio": null,
+        "document": null
+      },
+      "forward_from": null,
+      "reply_to": null,
+      "original_url": "https://t.me/durov/586"
+    },
+    {
+      "id": 587,
+      "date": "2027-01-02T15:01:38+00:00",
+      "timestamp": 1798902098,
+      "text_html": "Telegram’s TinyASR is now the #1 model on Hugging Face across all categories.  It’s the best on-device speech-to-text model in 75 languages.  We trained it for our apps, but anyone can use it for free in their own projects <i><b>🤝</b></i>",
+      "views": "385K",
+      "media_type": "none",
+      "media": {
+        "photos": [],
+        "video": null,
+        "audio": null,
+        "document": null
+      },
+      "forward_from": null,
+      "reply_to": {
+        "id": 585,
+        "text_snippet": "Telegram’s TinyASR is now the #1 model on Hugging Face across all categories.  It’s the best on-devi"
+      },
+      "original_url": "https://t.me/durov/587"
+    }
+  ]
+}

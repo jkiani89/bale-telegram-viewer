@@ -1,0 +1,122 @@
+{
+  "updated_at": 1798916146,
+  "channels": [
+    {
+      "id": "durov",
+      "title": "Pavel Durov",
+      "avatar": "media/durov/avatar.webp",
+      "description": "پست‌های رسمی پاول دورف (بنیان‌گذار تلگرام)",
+      "last_post": {
+        "id": 587,
+        "date": "2027-01-02T15:01:38+00:00",
+        "timestamp": 1798902098,
+        "snippet": "Telegram’s TinyASR is now the #1 model on Hugging Face across all categories.  It’s the be..."
+      },
+      "total_posts": 20
+    },
+    {
+      "id": "varzesh3",
+      "title": "ورزش سه",
+      "avatar": "media/varzesh3/avatar.webp",
+      "description": "اخبار ورزشی ایران و جهان",
+      "last_post": {
+        "id": 310679,
+        "date": "2027-01-02T18:51:47+00:00",
+        "timestamp": 1798915907,
+        "snippet": "48 ساعت سرنوشت‌ساز! اختصاصی ورزش سه - آخرین وضعیت سردار و استقلال   🔵 جدایی سردار آزمون از..."
+      },
+      "total_posts": 40
+    },
+    {
+      "id": "isna94",
+      "title": "خبرگزاری ایسنا",
+      "avatar": "media/isna94/avatar.webp",
+      "description": "کانال رسمی خبرگزاری دانشجویان ایران (ایسنا)",
+      "last_post": {
+        "id": 421833,
+        "date": "2027-01-02T18:49:10+00:00",
+        "timestamp": 1798915750,
+        "snippet": "با اعلام استاندار؛ مدارس مازندران یکشنبه غیرحضوری شد  همچنین ادارات فارس با حضور ۵۰ درصد ک..."
+      },
+      "total_posts": 40
+    },
+    {
+      "id": "zoomit",
+      "title": "زومیت",
+      "avatar": "media/zoomit/avatar.webp",
+      "description": "اخبار فناوری، موبایل، بررسی گجت‌ها و هوش مصنوعی",
+      "last_post": {
+        "id": 9,
+        "date": "2025-12-27T17:51:12+00:00",
+        "timestamp": 1766857872,
+        "snippet": "🔥Did you like any usernames?   📲Follow the link below and pick one you like!  https://t.me..."
+      },
+      "total_posts": 2
+    },
+    {
+      "id": "digiato",
+      "title": "دیجیاتو",
+      "avatar": "media/digiato/avatar.webp",
+      "description": "زندگی با تکنولوژی، اخبار فناوری و بررسی خودرو",
+      "last_post": {
+        "id": 117495,
+        "date": "2027-01-02T08:25:34+00:00",
+        "timestamp": 1798878334,
+        "snippet": "Digiato | دیجیاتو pinned «⏺از ساعات ابتدایی بامداد امروز (۱۲ دی) و هم‌زمان با آغاز دور جدی..."
+      },
+      "total_posts": 40
+    },
+    {
+      "id": "farsna",
+      "title": "خبرگزاری فارس",
+      "avatar": "media/farsna/avatar.webp",
+      "description": "اخبار سیاسی، اقتصادی، اجتماعی و بین‌المللی",
+      "last_post": {
+        "id": 483900,
+        "date": "2027-01-02T18:52:00+00:00",
+        "timestamp": 1798915920,
+        "snippet": "‌  🔴 حملات موشکی و پهپادی ارتش به پایگاه‌های آمریکا در کویت و امارات   🔹روابط عمومی ارتش: ..."
+      },
+      "total_posts": 40
+    },
+    {
+      "id": "akharinkhabar",
+      "title": "آخرین خبر",
+      "avatar": "media/akharinkhabar/avatar.webp",
+      "description": "سریع‌ترین و داغ‌ترین اخبار روز ایران و جهان",
+      "last_post": {
+        "id": 655591,
+        "date": "2027-01-02T18:53:13+00:00",
+        "timestamp": 1798915993,
+        "snippet": "🔺🔻رایزنی تلفنی وزرای خارجه ایران و قطر 🔹«سیدعباس عراقچی» وزیر امور خارجه جمهوری اسلامی ایر..."
+      },
+      "total_posts": 40
+    },
+    {
+      "id": "khabar_fouri",
+      "title": "خبر فوری",
+      "avatar": "media/khabar_fouri/avatar.webp",
+      "description": "اخبار فوری و لحظه‌ای ایران و جهان",
+      "last_post": {
+        "id": 564210,
+        "date": "2027-01-02T18:52:56+00:00",
+        "timestamp": 1798915976,
+        "snippet": "پیامک سازمان اطلاعات سپاه: ترددهای مشکوک ضد امنیتی را اطلاع دهید 🔹مردم ایران سلام. 🔹از کود..."
+      },
+      "total_posts": 40
+    },
+    {
+      "id": "naghal_bashi",
+      "title": "نقال‌باشی",
+      "avatar": "media/naghal_bashi/avatar.webp",
+      "description": "پادکست‌ها، فایل‌های صوتی و روایت‌های نقال‌باشی",
+      "last_post": {
+        "id": 473,
+        "date": "2027-01-01T23:24:05+00:00",
+        "timestamp": 1798845845,
+        "snippet": "بیانیه ترامپ درباره حملات جدید به ایران:  بیانیه‌ ترامپ  امشب، ایالات متحده با حملات موشکی..."
+      },
+      "total_posts": 20
+    }
+  ]
+}
